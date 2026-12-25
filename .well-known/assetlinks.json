@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls", "delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.nazarrakho.app",
+      "sha256_cert_fingerprints": [
+        "DE:71:83:01:98:57:90:1C:D2:2B:67:B7:36:FD:04:CB:32:3B:77:6A:FE:39:CF:C7:1C:64:82:74:5E:E3:9C:EB"
+      ]
+    }
+  }
+]
